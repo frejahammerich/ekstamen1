@@ -367,9 +367,14 @@ button { font: inherit; }
 
 /* Om mig */
 .about-page {
-  background:
-    var(--flower) -3.5rem calc(100% + 8.5rem) / clamp(12rem, 23vw, 22rem) auto no-repeat,
-    var(--silk) right -13rem bottom / clamp(19rem, 43vw, 39rem) 78% no-repeat;
+  background: var(--silk) right -13rem bottom / clamp(19rem, 43vw, 39rem) 78% no-repeat;
+}
+
+.about-page::after {
+  content: "";
+  display: block;
+  height: clamp(5rem, 11vw, 10.5rem);
+  background: var(--flower) left -3.5rem top / clamp(12rem, 23vw, 22rem) auto no-repeat;
 }
 
 .about-intro { padding-block: clamp(1rem, 2vw, 2rem) clamp(1rem, 3vw, 3rem); }
@@ -435,10 +440,11 @@ button { font: inherit; }
 .education p { margin-bottom: 0; }
 
 .about-background {
-  padding-block: clamp(1.5rem, 3.4vw, 3rem) clamp(5rem, 11vw, 10.5rem);
+  padding-block: clamp(1.5rem, 3.4vw, 3rem) 0.75rem;
 }
 
 .about-background p { max-width: 48em; }
+.about-background p:last-child { margin-bottom: 0; }
 
 /* Projekter */
 .portfolio-projects {
