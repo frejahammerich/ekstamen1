@@ -1,10 +1,113 @@
-<html lang="en">
+<!doctype html>
+<html lang="da">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freja Hammerich Thøgersen | Portfolio</title>
+  <meta name="description" content="Freja Hammerich Thøgersens portfolio med udvalgte projekter inden for multimediedesign.">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/bootstrap.min.js" defer></script>
 </head>
 <body>
+  <a class="visually-hidden-focusable skip-link" href="#indhold">Gå til indhold</a>
+  <header class="site-header theme-dark">
+    <nav class="site-nav navbar navbar-expand-lg" data-bs-theme="dark" aria-label="Hovedmenu">
+      <div class="container-fluid content-container">
+        <a class="navbar-brand site-brand line-after" href="index.html">Freja</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#hovedmenu"
+                aria-controls="hovedmenu" aria-expanded="false" aria-label="Vis eller skjul hovedmenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="hovedmenu">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Forside</a></li>
+            <li class="nav-item"><a class="nav-link" href="om-mig.html">Om mig</a></li>
+            <li class="nav-item"><a class="nav-link" href="projekter.html">Mine projekter</a></li>
+            <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
 
+  <main id="indhold">
+    <section class="hero" aria-labelledby="portfolio-navn">
+      <div class="container-fluid content-container">
+        <div class="row g-0 flex-lg-nowrap">
+          <div class="hero__copy col-12 col-lg-6">
+            <p class="hero__eyebrow line-after">Portfolio</p>
+            <h1 id="portfolio-navn">
+              <span class="hero__first-name d-block">Freja</span>
+              <span class="hero__last-name d-block">Hammerich Thøgersen</span>
+            </h1>
+            <p class="hero__role line-before line-after">Multimediedesigner</p>
+            <div class="hero__actions d-flex flex-wrap flex-lg-nowrap">
+              <a class="portfolio-button portfolio-button--primary" href="projekter.html">
+                Se mine projekter <img src="assets/images/arrow.svg" alt="" width="38" height="15">
+              </a>
+              <a class="portfolio-button portfolio-button--secondary" href="om-mig.html">Om mig</a>
+            </div>
+          </div>
+          <figure class="hero__portrait col-12 col-lg-6 mb-0">
+            <img src="assets/images/freja.png" width="1139" height="1381" alt="Portræt af Freja Hammerich Thøgersen">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects theme-dark" aria-labelledby="udvalgte-projekter">
+      <div class="container-fluid content-container">
+        <h2 class="projects__heading line-before line-after" id="udvalgte-projekter">Udvalgte projekter</h2>
+        <div class="projects__grid row g-0 justify-content-between align-items-center">
+          <article class="project-card col-12 col-md-3">
+            <h3 class="visually-hidden">DMJU</h3>
+            <a class="project-card__link" href="projekter.html#dmju">
+              <img src="assets/images/dmju.png" width="720" height="694" loading="lazy"
+                   alt="DMJU – redesign af hjemmeside">
+            </a>
+          </article>
+          <article class="project-card project-card--wide col-12 col-md-4">
+            <h3 class="visually-hidden">Art Nouveau</h3>
+            <a class="project-card__link" href="projekter.html#art-nouveau">
+              <img src="assets/images/art-nouveau.png" width="686" height="490" loading="lazy"
+                   alt="Art Nouveau – hjemmeside for Studenternes Kunstforening Sjælland">
+            </a>
+          </article>
+          <article class="project-card project-card--top col-12 col-md-3">
+            <h3 class="visually-hidden">Køge Filmklub</h3>
+            <a class="project-card__link" href="projekter.html#koege-filmklub">
+              <img src="assets/images/koege-filmklub.png" width="630" height="868" loading="lazy"
+                   alt="Køge Filmklub – hjemmeside for efterårsevent">
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <div class="section-divider" aria-hidden="true"></div>
+  </main>
+
+  <footer class="site-footer theme-dark">
+    <div class="container-fluid content-container">
+      <div class="row g-0">
+        <nav class="col-12 col-md-4 col-lg-5" aria-label="Footermenu">
+          <ul class="site-footer__links list-unstyled d-flex flex-column mb-0">
+            <li><a href="index.html" aria-current="page">Forside</a></li>
+            <li><a href="om-mig.html">Om mig</a></li>
+            <li><a href="projekter.html">Mine Projekter</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </nav>
+        <a class="site-brand site-footer__brand col-12 col-md-2 align-self-end" href="index.html">Freja</a>
+        <div class="site-footer__contact col-12 col-md-6 col-lg-5 d-flex flex-column justify-content-between text-md-end">
+          <a class="align-self-start align-self-md-end" href="kontakt.html">Kontakt mig!</a>
+          <address class="mb-0">
+            <a href="tel:+4550670247">+45 50 67 02 47</a><br>
+            <a href="mailto:Freja.hammerich.t@gmail.com">Freja.hammerich.t@gmail.com</a>
+          </address>
+        </div>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

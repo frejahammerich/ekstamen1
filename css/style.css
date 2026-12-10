@@ -1,0 +1,387 @@
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../assets/fonts/instrument-serif.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inclusive Sans";
+  src: url("../assets/fonts/inclusive-sans.woff2") format("woff2");
+  font-display: swap;
+}
+
+/* Farver, typografi og fælles mål */
+:root {
+  --color-primary: #5c101c;
+  --color-background: #d9cdbf;
+  --font-heading: "Instrument Serif", Georgia, serif;
+  --font-body: "Inclusive Sans", system-ui, sans-serif;
+  --radius-pill: 100vmax;
+  --page-gutter: clamp(1.25rem, 3.47vw, 3.125rem);
+  --floral-texture: url("../assets/images/hibiscus-texture.png");
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-primary);
+  font-family: var(--font-body);
+}
+
+a { color: inherit; }
+a:hover { color: inherit; }
+
+:where(a, button):focus-visible {
+  outline: 0.1875rem solid currentColor;
+  outline-offset: 0.25rem;
+}
+
+.skip-link {
+  display: inline-block;
+  padding: 0.75rem 1rem;
+}
+
+/* Typografi */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+/* Indholdsramme og dekorative linjer */
+.content-container {
+  max-width: 90rem;
+  padding-inline: var(--page-gutter);
+}
+
+.theme-dark {
+  background-color: var(--color-primary);
+  color: var(--color-background);
+}
+
+.line-before, .line-after {
+  display: flex;
+  align-items: center;
+  gap: var(--line-gap, 0.75rem);
+}
+
+.line-before::before, .line-after::after {
+  content: "";
+  flex: 0 1 auto;
+  width: var(--line-width, 0rem);
+  height: 0.1875rem;
+  background: var(--line-start, none) center / contain no-repeat;
+}
+
+.line-after::after { background-image: var(--line-end, none); }
+
+/* Header og navigation */
+.site-nav {
+  --bs-navbar-toggler-border-color: var(--color-background);
+  --bs-navbar-padding-y: clamp(0.5rem, 0.76vw, 0.6875rem);
+}
+
+.site-brand, .site-nav .nav-link {
+  color: inherit;
+  font-family: var(--font-heading);
+  text-decoration: none;
+}
+
+.site-brand {
+  font-size: clamp(2.5rem, 4.45vw, 4rem);
+  line-height: 1.3;
+}
+
+.site-nav .site-brand {
+  --line-end: url("../assets/images/brand-line.svg");
+  --line-width: clamp(2.5rem, 6.53vw, 5.875rem);
+  --line-gap: clamp(1rem, 2.45vw, 2.2rem);
+  padding-block: 0;
+}
+
+.site-nav .nav-link {
+  width: fit-content;
+  font-size: clamp(1.6rem, 2.78vw, 2.5rem);
+  line-height: 1.3;
+}
+
+.site-nav :is(.nav-link, .site-brand):is(:hover, :focus-visible) {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.site-nav .nav-link[aria-current="page"] {
+  background: url("../assets/images/active-line.svg") center bottom / 100% auto no-repeat;
+}
+
+.site-nav .navbar-toggler {
+  color: inherit;
+  min-height: 2.75rem;
+}
+
+.site-nav .navbar-toggler:focus-visible {
+  box-shadow: none;
+  outline: 0.1875rem solid currentColor;
+}
+
+/* Knapper */
+.portfolio-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.5rem, 1.8vw, 1.625rem);
+  min-height: 2.75rem;
+  padding: clamp(0.5rem, 1.2vw, 1.08rem) clamp(1rem, 2vw, 1.8rem);
+  border: 0.1875rem solid var(--color-primary);
+  border-radius: var(--radius-pill);
+  font: 400 clamp(1.25rem, 2.23vw, 2rem)/1.3 var(--font-heading);
+  text-decoration: none;
+}
+
+.portfolio-button--primary {
+  background: linear-gradient(#5c101c33, #5c101c33), var(--floral-texture) center / cover;
+  background-color: var(--color-primary);
+  color: var(--color-background);
+}
+
+.portfolio-button--primary:hover {
+  background: var(--color-primary);
+  color: var(--color-background);
+}
+
+.portfolio-button--secondary { background-color: var(--color-background); }
+.portfolio-button--secondary:hover {
+  background-color: var(--color-primary);
+  color: var(--color-background);
+}
+
+.portfolio-button:focus-visible { outline-color: var(--color-primary); }
+
+/* Hero */
+.hero {
+  overflow: clip;
+  background: url("../assets/images/silk.png") left top / clamp(14rem, 35vw, 31.25rem) auto no-repeat;
+  font-family: var(--font-heading);
+}
+
+.hero__copy {
+  position: relative;
+  z-index: 1;
+  padding-top: clamp(2rem, 3.95vw, 3.55rem);
+}
+
+.hero__eyebrow {
+  --line-end: url("../assets/images/portfolio-line.svg");
+  --line-width: 5.875rem;
+  width: fit-content;
+  margin-bottom: 0;
+  font-size: clamp(1.5rem, 2.78vw, 2.5rem);
+  line-height: 1.3;
+}
+
+.hero h1 { margin-bottom: 0.15em; }
+
+.hero__first-name {
+  font-size: clamp(5rem, 13.89vw, 12.5rem);
+  line-height: 1;
+}
+
+.hero__last-name {
+  font-size: clamp(2rem, 4.45vw, 4rem);
+  line-height: 1.3;
+}
+
+.hero__role {
+  --line-start: url("../assets/images/role-line.svg");
+  --line-end: var(--line-start);
+  --line-width: min(13.5vw, 6.5rem);
+  --line-gap: clamp(0.5rem, 1.5vw, 1.375rem);
+  width: fit-content;
+  margin: 0;
+  font-size: clamp(1.375rem, 2.5vw, 2.25rem);
+}
+
+.hero__actions {
+  gap: clamp(0.75rem, 1.39vw, 1.25rem);
+  margin-top: clamp(1.75rem, 5vw, 5rem);
+}
+
+.hero__portrait {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+  background: url("../assets/images/hibiscus.png") center 15% / min(95%, 32rem) auto no-repeat;
+}
+
+.hero__portrait img {
+  display: block;
+  width: min(100%, 30rem);
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* Udvalgte projekter */
+.projects {
+  background-image: linear-gradient(#5c101c22, #5c101c22), var(--floral-texture);
+  background-position: center;
+  background-size: cover;
+  padding-block: clamp(2rem, 2.5vw, 2.25rem) clamp(2.75rem, 5.63vw, 5.0625rem);
+}
+
+.projects__heading {
+  --line-start: url("../assets/images/projects-line-left.svg");
+  --line-end: url("../assets/images/projects-line-right.svg");
+  --line-width: min(12vw, 9.5625rem);
+  --line-gap: clamp(0.75rem, 1.39vw, 1.25rem);
+  justify-content: center;
+  font-size: clamp(1.65rem, 2.78vw, 2.5rem);
+  text-align: center;
+  margin-bottom: clamp(2rem, 5.77vw, 5.2rem);
+}
+
+.projects__grid { row-gap: 1.5rem; }
+
+.project-card__link {
+  display: block;
+  width: min(100%, 20rem);
+  margin-inline: auto;
+  border-radius: var(--radius-pill);
+}
+
+.project-card__link:hover {
+  outline: 0.125rem solid currentColor;
+  outline-offset: 0.25rem;
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  height: clamp(9rem, 17.5vw, 15.75rem);
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.project-card--wide .project-card__link { width: min(100%, 27.125rem); }
+.project-card--top img { object-position: top; }
+
+.section-divider {
+  height: clamp(1.5rem, 4.3vw, 3.875rem);
+  background: url("../assets/images/silk.png") 4.25vw 84% / clamp(14rem, 35vw, 31.25rem) auto no-repeat;
+}
+
+/* Footer */
+.site-footer {
+  padding-block: 1.5rem;
+  font-size: clamp(1rem, 2.23vw, 2rem);
+  line-height: 1.2;
+}
+
+.site-footer .content-container { padding-inline: calc(var(--page-gutter) + 0.65rem); }
+.site-footer .row { row-gap: 1.5rem; }
+.site-footer__links { gap: clamp(0.375rem, 1.67vw, 1.5rem); }
+.site-footer__contact { gap: 1rem; }
+.site-footer address { overflow-wrap: anywhere; }
+
+.site-footer a:not(.site-brand) {
+  display: inline-block;
+  min-height: 1.5rem;
+  text-decoration: none;
+}
+
+.site-footer a:hover, .site-footer a:focus-visible,
+.site-footer a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+/* Bootstrap åbner menuen ved lg. Heroens billedlag og overlap følger
+   samme skift, da Bootstrap-klasser ikke kan styre billedbeskæringen. */
+@media (min-width: 992px) {
+  .site-nav .navbar-nav {
+    width: 100%;
+    justify-content: space-between;
+    padding-inline: min(15.1vw, 13.6rem) min(7.4vw, 6.65rem);
+  }
+
+  .site-nav .nav-link {
+    padding: 0;
+    white-space: nowrap;
+  }
+
+  .hero {
+    min-height: min(61.32vw, 55.1875rem);
+    background-image:
+      url("../assets/images/hibiscus.png"),
+      url("../assets/images/hibiscus.png"),
+      radial-gradient(ellipse at 29% 24%, var(--color-background) 0%, #d9cdbf00 34%),
+      url("../assets/images/silk.png");
+    background-size:
+      min(42.64vw, 38.375rem) auto,
+      min(42.64vw, 38.375rem) auto,
+      100% 100%,
+      min(34.8vw, 31.3rem) auto;
+    background-position:
+      calc(50% + min(42.78vw, 38.5rem)) min(7.36vw, 6.625rem),
+      calc(50% + min(13.19vw, 11.875rem)) max(-2.3vw, -2.07rem),
+      center,
+      left max(-0.9vw, -0.8125rem) top;
+  }
+
+  .hero__copy {
+    padding-left: min(7.57vw, 6.8125rem);
+    padding-right: 0;
+  }
+
+  .hero__copy::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: min(1.8vw, 1.625rem);
+    left: min(2.78vw, 2.5rem);
+    width: min(35.5vw, 31.95rem);
+    height: min(30.42vw, 27.375rem);
+    border-radius: 3.8rem;
+    background: var(--color-background);
+    opacity: 0.9;
+    filter: blur(0.625rem);
+  }
+
+  .hero__role { margin-inline-start: max(-0.83vw, -0.75rem); }
+  .hero__actions {
+    margin-top: min(10.85vw, 9.76rem);
+    margin-left: min(0.28vw, 0.25rem);
+    width: max-content;
+  }
+
+  .hero__actions .portfolio-button { white-space: nowrap; }
+  .portfolio-button--primary { min-width: min(22.22vw, 20rem); }
+  .portfolio-button--secondary { min-width: min(14.38vw, 12.94rem); }
+
+  .hero__portrait {
+    align-items: flex-start;
+    justify-content: flex-start;
+    align-self: stretch;
+    margin-top: min(5.69vw, 5.125rem);
+    margin-left: max(-5.5vw, -4.95rem);
+    background: none;
+    height: min(55.63vw, 50.0625rem);
+  }
+
+  .hero__portrait img {
+    width: min(52.08vw, 46.875rem);
+    max-width: none;
+    aspect-ratio: auto;
+  }
+
+  .project-card { flex-basis: 23.88%; }
+  .project-card--wide { flex-basis: 32.39%; }
+
+  .site-footer { padding-block: 0.5625rem 2.5rem; }
+  .site-footer__links { padding-top: 2.1875rem; }
+  .site-footer__brand {
+    padding-inline-start: 1.15rem;
+    transform: translateY(0.9rem);
+  }
+}
