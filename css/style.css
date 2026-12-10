@@ -405,6 +405,7 @@ button { font: inherit; }
 .about-visual::after {
   content: "";
   position: absolute;
+  z-index: 1;
   pointer-events: none;
   background: var(--flower) center / contain no-repeat;
   width: 62%;
@@ -418,11 +419,13 @@ button { font: inherit; }
   width: 100%;
   height: auto;
   border-radius: 50%;
+  transform: scale(1.13);
+  transform-origin: center top;
 }
 
 .about-visual .portfolio-button {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   font-family: var(--font-body);
   font-size: clamp(0.9rem, 2.25vw, 2rem);
 }
