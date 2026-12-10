@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | Freja Hammerich Thøgersen</title>
+  <meta name="description" content="Kontakt Freja Hammerich Thøgersen i Køge via e-mail eller telefon.">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/bootstrap.min.js" defer></script>
+  <script src="js/portfolio.js" defer></script>
+</head>
+<body>
+  <a class="visually-hidden-focusable skip-link" href="#indhold">Gå til indhold</a>
+  <header class="site-header theme-dark">
+    <nav class="site-nav navbar navbar-expand-lg" data-bs-theme="dark" aria-label="Hovedmenu">
+      <div class="container-fluid content-container">
+        <a class="navbar-brand site-brand line-after" href="index.html">Freja</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#hovedmenu"
+                aria-controls="hovedmenu" aria-expanded="false" aria-label="Vis eller skjul hovedmenu">
+          <span class="site-nav__icon" aria-hidden="true"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="hovedmenu">
+          <button class="site-nav__close d-lg-none" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#hovedmenu" aria-controls="hovedmenu" aria-label="Luk hovedmenu">×</button>
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Forside</a></li>
+            <li class="nav-item"><a class="nav-link" href="om-mig.html">Om mig</a></li>
+            <li class="nav-item"><a class="nav-link" href="projekter.html">Mine projekter</a></li>
+            <li class="nav-item"><a class="nav-link" href="kontakt.html" aria-current="page">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="indhold" class="inner-page contact-page">
+    <div class="container-fluid content-container contact-layout">
+      <h1 class="page-title contact-title">Kontakt <br class="d-lg-none">mig <br class="d-none d-lg-inline">her!</h1>
+      <div class="row g-0 justify-content-between">
+        <div class="contact-copy col-lg-6">
+          <p>Vis du syndes jeg lyder interessant og vil hører mere<br>
+            eller lyder jeg som et godt Match til jer så er du velkommen til at kontakte mig her!</p>
+          <address>
+            <ul class="list-unstyled mb-0">
+              <li><span class="contact-icon contact-icon--mail" aria-hidden="true"></span><a href="mailto:Freja.hammerich.t@gmail.com">Freja.hammerich.t@gmail.com</a></li>
+              <li><span class="contact-icon contact-icon--phone" aria-hidden="true"></span><a href="tel:+4550670247">+45 50 67 02 47</a></li>
+              <li><span class="contact-icon contact-icon--place" aria-hidden="true"></span>Køge, Danmark</li>
+            </ul>
+          </address>
+        </div>
+        <form class="contact-form theme-dark col-lg" id="kontaktformular" action="mailto:Freja.hammerich.t@gmail.com" method="post" enctype="text/plain">
+          <div class="contact-field">
+            <label for="navn">Navn*</label>
+            <input id="navn" name="navn" autocomplete="name" placeholder=" " required>
+          </div>
+          <div class="contact-field">
+            <label for="email">E-mail*</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder=" " required>
+          </div>
+          <div class="contact-field">
+            <label for="emne">Emne*</label>
+            <input id="emne" name="subject" placeholder=" " required>
+          </div>
+          <div class="contact-field">
+            <label for="besked">Din besked*</label>
+            <textarea id="besked" name="body" rows="4" placeholder=" " required></textarea>
+          </div>
+          <p class="contact-form__note" id="kontakt-hjaelp">Åbner dit e-mailprogram. Send beskeden derfra.</p>
+          <button class="portfolio-button portfolio-button--light" type="submit" aria-describedby="kontakt-hjaelp">Send besked <span aria-hidden="true">→</span></button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer theme-dark">
+    <div class="container-fluid content-container">
+      <div class="row g-0">
+        <nav class="col-12 col-md-4 col-lg-5" aria-label="Footermenu">
+          <ul class="site-footer__links list-unstyled d-flex flex-column mb-0">
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="om-mig.html">Om mig</a></li>
+            <li><a href="projekter.html">Mine Projekter</a></li>
+            <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+          </ul>
+        </nav>
+        <a class="site-brand site-footer__brand col-12 col-md-2 align-self-end" href="index.html">Freja</a>
+        <div class="site-footer__contact col-12 col-md-6 col-lg-5 d-flex flex-column justify-content-lg-between text-end">
+          <a class="align-self-end" href="kontakt.html">Kontakt mig!</a>
+          <address class="site-footer__address d-flex flex-column mb-0">
+            <a href="tel:+4550670247">+45 50 67 02 47</a>
+            <a href="mailto:Freja.hammerich.t@gmail.com">Freja.hammerich.t@gmail.com</a>
+          </address>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
